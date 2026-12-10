@@ -1,0 +1,58 @@
+export const CATEGORIES = [
+  {
+    id: 'freshwater-fish',
+    name: 'Freshwater Fish',
+    shortDesc: 'Tender river cuts including Rohu, Katla & Indian Basa.',
+    image: '/images/cat-freshwater.jpg',
+    itemCount: '12+ cuts',
+  },
+  {
+    id: 'sea-fish',
+    name: 'Sea Fish',
+    shortDesc: 'Daily coastal catch like Bangda, Surmai & coastal classics.',
+    image: '/images/prod-bangda.jpg',
+    itemCount: '18+ cuts',
+  },
+  {
+    id: 'premium-fish',
+    name: 'Premium Fish',
+    shortDesc: 'Chef-grade Silver Pomfret, Rawas & Prime Seer steaks.',
+    image: '/images/prod-pomfret.jpg',
+    itemCount: '10+ cuts',
+  },
+  {
+    id: 'prawns-shrimps',
+    name: 'Prawns & Shrimps',
+    shortDesc: 'Cleaned, deveined white prawns & jumbo tiger prawns.',
+    image: '/images/prod-prawns.jpg',
+    itemCount: '9+ packs',
+  },
+  {
+    id: 'crabs',
+    name: 'Crabs',
+    shortDesc: 'Sweet-fleshed Blue Swimmer & meaty Mud Crabs.',
+    image: '/images/prod-crab.jpg',
+    itemCount: '5+ varieties',
+  },
+  {
+    id: 'shellfish',
+    name: 'Shellfish',
+    shortDesc: 'Coastal green mussels, clams & whole-shell delicacies.',
+    image: '/images/cat-shellfish.jpg',
+    itemCount: '6+ selections',
+  },
+  {
+    id: 'ready-to-cook',
+    name: 'Ready-to-Cook',
+    shortDesc: 'Coastal masala-marinated fillets & tawa-ready skewers.',
+    image: '/images/cat-ready-to-cook.jpg',
+    itemCount: '8+ marinades',
+  },
+  {
+    id: 'dried-fish',
+    name: 'Dried Fish',
+    shortDesc: 'Hygienically sun-dried Bombil, Jawla & coastal dry catch.',
+    image: '/images/cat-dried-fish.jpg',
+    itemCount: '7+ packs',
+  },
+];
